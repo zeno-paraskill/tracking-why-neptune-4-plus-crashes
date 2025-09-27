@@ -1,3 +1,9 @@
+; max_z_height: 5.03
+; HEADER_BLOCK_END
+
+; external perimeters extrusion width = 0.40mm
+; perimeters extrusion width = 0.80mm
+; infill extrusion width = 0.44mm
 ; solid infill extrusion width = 0.48mm
 ; top infill extrusion width = 0.38mm
 ; support material extrusion width = 0.38mm
